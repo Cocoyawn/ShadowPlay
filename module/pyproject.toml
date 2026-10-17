@@ -1,0 +1,16 @@
+[project]
+name = "shadowplay-shadow-detector"
+version = "0.1.0"
+description = "Real-time projected-shadow detection module for ShadowPlay"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+    "numpy>=1.26,<3",
+    "opencv-python>=4.9,<5",
+    "pygrabber==0.2; sys_platform == 'win32'",
+]
+
+[dependency-groups]
+dev = ["pytest>=8,<10"]
+
+[tool.uv]
+package = false
