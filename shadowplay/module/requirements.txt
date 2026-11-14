@@ -1,0 +1,5 @@
+numpy>=1.26,<3
+opencv-python>=4.9,<5
+pytest>=8,<10
+pygrabber==0.2; sys_platform == "win32"
+
