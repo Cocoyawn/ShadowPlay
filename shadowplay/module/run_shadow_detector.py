@@ -3,6 +3,7 @@ from __future__ import annotations
 import argparse
 import json
 import time
+import tempfile
 from collections import deque
 from pathlib import Path
 from typing import Any
@@ -11,6 +12,7 @@ import cv2
 import numpy as np
 
 from shadow_detector import DetectorConfig, PerspectiveMapper, ShadowDetector
+from shadow_detector.checkerboard import project_and_calibrate
 from shadow_detector.camera import (
     DEFAULT_CAMERA_HEIGHT,
     DEFAULT_CAMERA_WIDTH,
@@ -121,6 +123,33 @@ def select_region(
         cv2.destroyWindow(REGION_WINDOW)
 
 
+def calibration_key(method: str) -> str:
+    return "checkerboard_corners" if method == "checkerboard" else "corners"
+
+
+def calibrate_region(method, capture, mirror, config, config_path):
+    key = calibration_key(method)
+    if method == "checkerboard":
+        corners = project_and_calibrate(capture, mirror)
+    else:
+        corners = select_region(capture, mirror, config.get("screen", {}).get(key))
+    if corners is None:
+        return None
+    updated = {**config, "screen": {**config.get("screen", {}), key: corners}}
+    temp = tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=config_path.parent, delete=False)
+    temp_path = Path(temp.name)
+    try:
+        with temp:
+            json.dump(updated, temp, ensure_ascii=False, indent=2)
+            temp.write("\n")
+        temp_path.replace(config_path)
+    finally:
+        temp_path.unlink(missing_ok=True)
+    config.update(updated)
+    print(f"Saved {method} calibration to {config_path}.")
+    return corners
+
+
 def collect_background(
     capture: cv2.VideoCapture,
     mapper: PerspectiveMapper,
@@ -187,6 +216,8 @@ def draw_overlay(frame: np.ndarray, observation: Any, fps: float, config: Detect
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Real-time projected-shadow contour detector")
+    parser.add_argument("--calibration-method", choices=("four-corner", "checkerboard"),
+                        default="four-corner", help="screen geometry method (R to repeat)")
     parser.add_argument("--config", default="config.json", help="JSON configuration path")
     parser.add_argument("--source", help="auto, camera index/name, or video path; overrides config")
     parser.add_argument("--list-cameras", action="store_true", help="show camera names and indices, then exit")
@@ -254,17 +285,31 @@ def main() -> None:
     if actual_width < requested_width or actual_height < requested_height:
         print("Warning: source resolution is below the requested size; rectification may upscale the image without adding detail.")
 
+    mirror = bool(output_cfg.get("mirror", False))
+    method = args.calibration_method
+    corners = screen_cfg.get(calibration_key(method))
+    if method == "checkerboard" and corners is None:
+        try:
+            corners = calibrate_region(method, capture, mirror, config, config_path)
+        except Exception:
+            capture.release()
+            raise
+        if corners is None:
+            capture.release()
+            print("No checkerboard mapping available. Calibration ended.")
+            return
     mapper = PerspectiveMapper(
-        screen_cfg.get("corners"),
+        corners,
         (
             int(screen_cfg.get("output_width", DEFAULT_OUTPUT_SIZE[0])),
             int(screen_cfg.get("output_height", DEFAULT_OUTPUT_SIZE[1])),
         ),
     )
-    mirror = bool(output_cfg.get("mirror", False))
     background_path = Path(args.background)
+    if method == "checkerboard":
+        background_path = background_path.with_stem(background_path.stem + ".checkerboard")
 
-    needs_background = args.recalibrate or not background_path.exists()
+    needs_background = method == "checkerboard" or args.recalibrate or not background_path.exists()
     if not needs_background:
         detector.load_background(str(background_path))
         if detector.background.shape[:2] != (mapper.output_size[1], mapper.output_size[0]):
@@ -331,17 +376,9 @@ def main() -> None:
                 detector.calibrate(frames)
                 detector.save_background(str(background_path))
             if key == ord("r"):
-                corners = select_region(capture, mirror, mapper.corners)
+                corners = calibrate_region(method, capture, mirror, config, config_path)
                 if corners is not None:
-                    updated_config = json.loads(json.dumps(config))
-                    updated_config.setdefault("screen", {})["corners"] = corners
-                    config_path.write_text(
-                        json.dumps(updated_config, ensure_ascii=False, indent=2) + "\n",
-                        encoding="utf-8",
-                    )
-                    config = updated_config
                     mapper.set_corners(corners)
-                    print(f"Recognition region saved to {config_path}.")
                     print("Clear the projection surface. Capturing a new background in 2 seconds...")
                     time.sleep(2.0)
                     frames = collect_background(capture, mapper, 25, mirror)

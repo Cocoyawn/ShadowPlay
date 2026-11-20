@@ -8,6 +8,8 @@ from pathlib import Path
 
 import cv2
 
+from . import macos_camera
+
 
 DEFAULT_INTERNAL_KEYWORDS = ("integrated", "built-in", "builtin", "internal", "内置", "集成")
 EXTERNAL_KEYWORDS = ("external", "usb", "uvc", "logitech", "razer", "elgato")
@@ -142,6 +144,23 @@ def open_source(
 
     if value.isdecimal():
         index = int(value)
+        if sys.platform != "win32":
+            backend = cv2.CAP_AVFOUNDATION if sys.platform == "darwin" else cv2.CAP_ANY
+            if sys.platform == "darwin":
+                status = macos_camera.authorization_status()
+                if status in (macos_camera.DENIED, macos_camera.RESTRICTED):
+                    raise macos_camera.permission_error(status)
+            capture = cv2.VideoCapture(index, backend)
+            if sys.platform == "darwin" and status == macos_camera.NOT_DETERMINED and not capture.isOpened():
+                capture.release()
+                status = macos_camera.wait_for_authorization()
+                if status != macos_camera.AUTHORIZED:
+                    raise macos_camera.permission_error(status)
+                capture = cv2.VideoCapture(index, backend)
+            if capture.isOpened():
+                return capture
+            capture.release()
+            raise RuntimeError(f"Cannot open camera index {index}")
         devices = list_camera_devices(internal_keywords)
         device = next((device for device in devices if device.index == index), None)
         if device is None:

@@ -57,6 +57,8 @@ def main() -> int:
     parser.add_argument("--godot", default=find_godot(), help="Godot executable path")
     parser.add_argument("--source", help="camera index/name or video; default from detector config")
     parser.add_argument("--config", default=str(ROOT / "module/config.json"))
+    parser.add_argument("--calibration-method", choices=("four-corner", "checkerboard"),
+                        default="four-corner", help="screen geometry method")
     parser.add_argument("--background", default=str(ROOT / "module/background.png"))
     parser.add_argument("--grid", type=int, choices=(128, 256, 512), default=256)
     parser.add_argument("--port", type=int, default=7001)
@@ -82,6 +84,7 @@ def main() -> int:
         game_command.append("--profile=optical")
     detector_command = [sys.executable, "-u", str(ROOT / "module/run_shadow_detector.py"), "--godot",
                         "--config", args.config, "--background", args.background,
+                        "--calibration-method", args.calibration_method,
                         "--grid", str(args.grid), "--godot-port", str(args.port),
                         "--calibration-id", str(args.calibration_id)]
     if args.source is not None:

@@ -3,12 +3,11 @@
 from __future__ import annotations
 
 import argparse
-import json
 from pathlib import Path
 
 import cv2
 
-from run_shadow_detector import load_config, select_region
+from run_shadow_detector import load_config, calibrate_region
 from shadow_detector.camera import (
     DEFAULT_CAMERA_HEIGHT,
     DEFAULT_CAMERA_WIDTH,
@@ -18,7 +17,9 @@ from shadow_detector.camera import (
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Select the four corners of the projected game area")
+    parser = argparse.ArgumentParser(description="Calibrate the projected game area")
+    parser.add_argument("--calibration-method", choices=("four-corner", "checkerboard"),
+                        default="four-corner")
     parser.add_argument("--config", default="config.json", help="JSON configuration to update")
     parser.add_argument("--source", help="auto, camera index/name, or video path; overrides config")
     parser.add_argument("--list-cameras", action="store_true", help="show camera names and indices, then exit")
@@ -50,10 +51,10 @@ def main() -> None:
         print(f"Capture resolution: {actual_width}x{actual_height} (requested {requested_width}x{requested_height})")
         if actual_width < requested_width or actual_height < requested_height:
             print("Warning: source resolution is below the requested size; rectification may upscale the image without adding detail.")
-        corners = select_region(
-            capture,
+        corners = calibrate_region(
+            args.calibration_method, capture,
             bool(config.get("output", {}).get("mirror", False)),
-            config.get("screen", {}).get("corners"),
+            config, config_path,
         )
     finally:
         capture.release()
@@ -61,9 +62,6 @@ def main() -> None:
     if corners is None:
         print("Region selection cancelled; configuration was not changed.")
         return
-    config.setdefault("screen", {})["corners"] = corners
-    config_path.write_text(json.dumps(config, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Recognition region saved to {config_path}.")
     print("Run the detector with --recalibrate because the camera geometry has changed.")
 
 

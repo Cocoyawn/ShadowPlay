@@ -25,7 +25,8 @@ uv run --project module python tools/run_camera.py --source 0
 启动器同时打开 Godot 和识别预览；macOS 自动寻找 Applications / Downloads 下的 Godot.app，其他位置或 Windows 使用 `--godot "/实际路径/Godot"`。`--source 0` 指摄像头编号，外接设备可改成 `1` 等；不指定时按配置选择。加入 `--fullscreen` 全屏启动。关闭游戏、识别窗口按 Q 或终端 Ctrl+C 会结束两个进程。识别异常退出时保留游戏窗口，可按 D 进入 Demo；修复错误后重新运行启动器。
 
 - **游戏窗口：D 切换正式 / Demo，← / → 移动，Space 跳跃。** 摄像头进程继续运行，Demo 不应用外部地图；切回正式立即清空试玩地形，等待新的识别快照。试玩中编辑的物体会保留。
-- **识别窗口：R 选择投影区域四角，依次左上、右上、右下、左下，然后按 S 保存；C 重采背景；Q 退出。** 首次启动清空投影区域，等待采样；标定期间暂停发送，游戏会因断流冻结。角点保存到 `module/config.json`。
+- **幕面标定**可通过 `--calibration-method four-corner`（默认，四角标定）或 `--calibration-method checkerboard`（OpenCV ChArUco 棋盘标定）选择。在识别窗口按 R 可重做当前方法。操作、保存位置与验收步骤见[幕面标定方案](docs/SCREEN_CALIBRATION.md)。
+- **四角标定模式：在识别窗口按 R 选择投影区域四角，依次左上、右上、右下、左下，然后按 S 保存；C 重采背景；Q 退出。** 首次启动清空投影区域，等待采样；标定期间暂停发送，游戏会因断流冻结。角点保存到 `module/config.json`。
 - 用 `Brightness below` 滑块调整亮度阈值（默认 120），低于阈值视为阴影。建议让识别预览留在电脑屏幕，Godot 放到投影屏幕，四角只包含投影区域。
 - 默认以 20 Hz 发送 256×144 完整地图；`--grid 128` / `--grid 512` 可选其他精度。Godot 适配配置默认保留孔洞，复用原算法的去噪和平滑；预览显示接收端应用序号与错误。
 - 正式画面默认使用 `camera` 监视配置：亮底，直接显示重建地形、玩家和目标；D 切到 Demo 恢复夜景。真正投影时加 `--projection`（等价于 Godot 的 `--profile=optical`），只投玩家和目标，避免把界面再次识别为阴影。显式 `--profile` / `--view` 不随 D 改变。
@@ -38,7 +39,7 @@ uv run --project module python tools/run_camera.py --source 0
 uv run --project module python module/run_shadow_detector.py --godot --source 0
 ```
 
-可复制 `module/config.godot.example.json` 为 `module/config.json` 再调整参数；已有配置优先，不会覆盖。改变摄像头/角点后使用 `--recalibrate` 或在预览按 R 重新标定。请只运行一个发送端，勿同时启动旧 `backend.service`。真实摄像头曝光、软阴影和投影闭环仍需现场调试。
+可复制 `module/config.godot.example.json` 为 `module/config.json` 再调整参数；已有配置优先，不会覆盖。改变摄像头或投影位置后，在识别预览按 R 重做几何标定。`--recalibrate` 或 C 用于重采背景。请只运行一个发送端，勿同时启动旧 `backend.service`。真实摄像头曝光、软阴影和投影闭环仍需现场调试。
 
 ## 命令行启动
 
