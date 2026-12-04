@@ -1,0 +1,95 @@
+{
+  "camera": {
+    "source": "auto",
+    "preferred_name": "",
+    "internal_name_keywords": [
+      "integrated",
+      "built-in",
+      "builtin",
+      "internal",
+      "内置",
+      "集成"
+    ],
+    "width": 1920,
+    "height": 1080,
+    "fps": 60
+  },
+  "screen": {
+    "corners": [
+      [
+        0.153205,
+        0.059314
+      ],
+      [
+        0.859823,
+        0.126043
+      ],
+      [
+        0.928609,
+        0.813716
+      ],
+      [
+        0.068786,
+        0.782206
+      ]
+    ],
+    "output_width": 960,
+    "output_height": 540,
+    "checkerboard_corners": [
+      [
+        0.36990201473236084,
+        0.5289343595504761
+      ],
+      [
+        0.6290688514709473,
+        0.5354898571968079
+      ],
+      [
+        0.6622030735015869,
+        0.806095540523529
+      ],
+      [
+        0.3278069794178009,
+        0.803874671459198
+      ]
+    ]
+  },
+  "detector": {
+    "algorithm": "brightness",
+    "brightness_threshold": 120,
+    "minimum_width_px": 0,
+    "relative_drop": 0.2,
+    "minimum_drop": 24,
+    "maximum_chroma_distance": 0.16,
+    "absolute_dark_threshold": 62,
+    "use_adaptive_threshold": false,
+    "adaptive_block_size": 71,
+    "adaptive_c": 13,
+    "minimum_area": 250,
+    "open_kernel": 3,
+    "close_kernel": 11,
+    "gray_blur_kernel": 3,
+    "boundary_blur_kernel": 1,
+    "fill_holes": true,
+    "temporal_alpha": 0.55,
+    "temporal_threshold": 0.48,
+    "polygon_epsilon": 0.005,
+    "edge_low": 30,
+    "edge_high": 100,
+    "edge_close_kernel": 7,
+    "edge_min_dark_fraction": 0.35,
+    "model_path": "",
+    "model_input_width": 256,
+    "model_input_height": 256,
+    "model_output_kind": "probability",
+    "model_shadow_threshold": 0.5
+  },
+  "output": {
+    "udp_host": "127.0.0.1",
+    "udp_port": 8765,
+    "send_udp": true,
+    "godot_grid_temporal_alpha": 0.45,
+    "godot_grid_temporal_threshold": 0.5,
+    "mirror": false
+  }
+}

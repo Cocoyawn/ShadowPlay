@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="750" viewBox="0 0 1280 750"><title>ShadowPlay 圆片投影与阴影边缘测量</title><rect width="1280" height="750" fill="#faf9f4"/>
+<text x="50" y="55" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="37" font-weight="600" fill="#182e37" text-anchor="start">圆片的影子有多锋利？</text>
+<text x="1228" y="51" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="18" font-weight="400" fill="#536a6f" text-anchor="end">ShadowPlay  /  光学示意</text>
+<path d="M50,77 L1230,77" fill="none" stroke="#b8c6c1" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="115" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="24" font-weight="600" fill="#182e37" text-anchor="start">经过圆心的光路截面</text>
+<text x="810" y="115" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="24" font-weight="600" fill="#182e37" text-anchor="start">幕面正视图</text>
+<polygon points="432,205 670,162.39506172839506 670,199.12345679012347" fill="#e4cead"/>
+<polygon points="432,271 670,276.87654320987656 670,313.60493827160496" fill="#e4cead"/>
+<polygon points="432,205 670,199.12345679012347 670,276.87654320987656 432,271" fill="#b4c4c4"/>
+<path d="M108,213 L670,199.12345679012347" fill="none" stroke="#b16a25" stroke-width="1.4" stroke-dasharray="none"/>
+<path d="M108,213 L670,313.60493827160496" fill="none" stroke="#b16a25" stroke-width="1.4" stroke-dasharray="none"/>
+<path d="M108,263 L670,162.39506172839506" fill="none" stroke="#b16a25" stroke-width="1.4" stroke-dasharray="none"/>
+<path d="M108,263 L670,276.87654320987656" fill="none" stroke="#b16a25" stroke-width="1.4" stroke-dasharray="none"/>
+<path d="M85,238 L670,238" fill="none" stroke="#728883" stroke-width="1" stroke-dasharray="6 6"/>
+<path d="M108,213 L108,263" fill="none" stroke="#007b76" stroke-width="8" stroke-dasharray="none"/>
+<path d="M432,205 L432,271" fill="none" stroke="#182e37" stroke-width="8" stroke-dasharray="none"/>
+<path d="M670,141 L670,338" fill="none" stroke="#182e37" stroke-width="3" stroke-dasharray="none"/>
+<text x="108" y="184" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="18" font-weight="400" fill="#007b76" text-anchor="middle">有效出瞳</text>
+<text x="91" y="245" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="19" font-weight="400" fill="#007b76" text-anchor="end">D</text>
+<text x="432" y="183" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="19" font-weight="400" fill="#182e37" text-anchor="middle">不透光圆片</text>
+<text x="444" y="264" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="18" font-weight="400" fill="#182e37" text-anchor="start">2r</text>
+<text x="670" y="136" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="17" font-weight="400" fill="#182e37" text-anchor="middle">幕布</text>
+<path d="M685,162.39506172839506 L685,199.12345679012347" fill="none" stroke="#b16a25" stroke-width="2" stroke-dasharray="none"/>
+<path d="M681,162.39506172839506 L690,162.39506172839506" fill="none" stroke="#b16a25" stroke-width="2" stroke-dasharray="none"/>
+<path d="M681,199.12345679012347 L690,199.12345679012347" fill="none" stroke="#b16a25" stroke-width="2" stroke-dasharray="none"/>
+<text x="693" y="186.75925925925927" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="17" font-weight="400" fill="#b16a25" text-anchor="start">半影 w</text>
+<text x="606" y="246" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="17" font-weight="400" fill="#182e37" text-anchor="middle">本影</text>
+<path d="M432,342 L670,342" fill="none" stroke="#536a6f" stroke-width="1" stroke-dasharray="none"/>
+<path d="M432,337 L432,347" fill="none" stroke="#536a6f" stroke-width="2" stroke-dasharray="none"/>
+<path d="M670,337 L670,347" fill="none" stroke="#536a6f" stroke-width="2" stroke-dasharray="none"/>
+<text x="551.0" y="334" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="18" font-weight="400" fill="#536a6f" text-anchor="middle">z</text>
+<path d="M108,376 L670,376" fill="none" stroke="#536a6f" stroke-width="1" stroke-dasharray="none"/>
+<path d="M108,371 L108,381" fill="none" stroke="#536a6f" stroke-width="2" stroke-dasharray="none"/>
+<path d="M670,371 L670,381" fill="none" stroke="#536a6f" stroke-width="2" stroke-dasharray="none"/>
+<text x="389.0" y="368" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="18" font-weight="400" fill="#536a6f" text-anchor="middle">L</text>
+<defs><radialGradient id="shadow"><stop offset="0.00" stop-color="#223841"/><stop offset="0.68" stop-color="#223841"/><stop offset="0.77" stop-color="#465858"/><stop offset="0.85" stop-color="#94a29a"/><stop offset="0.93" stop-color="#d8dbcd"/><stop offset="1" stop-color="#f5f2e5"/></radialGradient></defs>
+<rect x="840" y="157" width="345" height="182" fill="#f5f2e5" stroke="#657b79" stroke-width="2"/><circle cx="997" cy="249" r="66" fill="url(#shadow)"/>
+<path d="M997,249 L1126,249" fill="none" stroke="#007b76" stroke-width="2" stroke-dasharray="none"/>
+<polygon points="1126,249 1115,244 1115,254" fill="#007b76"/>
+<text x="1060" y="230" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="17" font-weight="400" fill="#007b76" text-anchor="start">取样方向 x</text>
+<path d="M840,375 L1185,375" fill="none" stroke="#536a6f" stroke-width="1" stroke-dasharray="none"/>
+<path d="M840,370 L840,380" fill="none" stroke="#536a6f" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1185,370 L1185,380" fill="none" stroke="#536a6f" stroke-width="2" stroke-dasharray="none"/>
+<text x="1012.5" y="367" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="18" font-weight="400" fill="#536a6f" text-anchor="middle">幕宽 a</text>
+<path d="M1204,157 L1204,339" fill="none" stroke="#536a6f" stroke-width="1" stroke-dasharray="none"/>
+<path d="M1199,157 L1209,157" fill="none" stroke="#536a6f" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1199,339 L1209,339" fill="none" stroke="#536a6f" stroke-width="2" stroke-dasharray="none"/>
+<text x="1213" y="253" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="20" font-weight="400" fill="#536a6f" text-anchor="start">b</text>
+<path d="M50,405 L1230,405" fill="none" stroke="#b8c6c1" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="449" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="24" font-weight="600" fill="#182e37" text-anchor="start">沿圆片右边缘，由暗向亮取样</text>
+<text x="60" y="490" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="17" font-weight="400" fill="#536a6f" text-anchor="start">归一化光强</text>
+<path d="M124,502 L124,663" fill="none" stroke="#536a6f" stroke-width="2" stroke-dasharray="none"/>
+<path d="M124,663 L742,663" fill="none" stroke="#536a6f" stroke-width="2" stroke-dasharray="none"/>
+<text x="112" y="668" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="16" font-weight="400" fill="#536a6f" text-anchor="end">0</text>
+<path d="M124,663 L742,663" fill="none" stroke="#ccd4cc" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="112" y="653.2" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="16" font-weight="400" fill="#536a6f" text-anchor="end">10%</text>
+<path d="M124,648.2 L742,648.2" fill="none" stroke="#ccd4cc" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="112" y="534.8" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="16" font-weight="400" fill="#536a6f" text-anchor="end">90%</text>
+<path d="M124,529.8 L742,529.8" fill="none" stroke="#ccd4cc" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="112" y="520" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="16" font-weight="400" fill="#536a6f" text-anchor="end">100%</text>
+<path d="M124,515 L742,515" fill="none" stroke="#ccd4cc" stroke-width="1" stroke-dasharray="4 5"/>
+<polyline fill="none" stroke="#007b76" stroke-width="4" points="124.0,663.0 286.0,663.0 287.5,662.9 289.0,662.7 290.5,662.5 292.0,662.3 293.5,662.0 295.0,661.7 296.5,661.4 298.0,661.0 299.5,660.6 301.0,660.2 302.5,659.8 304.0,659.4 305.5,658.9 307.0,658.4 308.5,658.0 310.0,657.5 311.5,656.9 313.0,656.4 314.5,655.9 316.0,655.3 317.5,654.7 319.0,654.1 320.5,653.5 322.0,652.9 323.5,652.3 325.0,651.7 326.5,651.1 328.0,650.4 329.5,649.7 331.0,649.1 332.5,648.4 334.0,647.7 335.5,647.0 337.0,646.3 338.5,645.6 340.0,644.9 341.5,644.2 343.0,643.4 344.5,642.7 346.0,641.9 347.5,641.2 349.0,640.4 350.5,639.6 352.0,638.9 353.5,638.1 355.0,637.3 356.5,636.5 358.0,635.7 359.5,634.9 361.0,634.1 362.5,633.2 364.0,632.4 365.5,631.6 367.0,630.8 368.5,629.9 370.0,629.1 371.5,628.2 373.0,627.4 374.5,626.5 376.0,625.7 377.5,624.8 379.0,623.9 380.5,623.0 382.0,622.2 383.5,621.3 385.0,620.4 386.5,619.5 388.0,618.6 389.5,617.7 391.0,616.8 392.5,615.9 394.0,615.0 395.5,614.1 397.0,613.2 398.5,612.3 400.0,611.4 401.5,610.5 403.0,609.6 404.5,608.6 406.0,607.7 407.5,606.8 409.0,605.9 410.5,604.9 412.0,604.0 413.5,603.1 415.0,602.1 416.5,601.2 418.0,600.3 419.5,599.3 421.0,598.4 422.5,597.5 424.0,596.5 425.5,595.6 427.0,594.6 428.5,593.7 430.0,592.8 431.5,591.8 433.0,590.9 434.5,589.9 436.0,589.0 437.5,588.1 439.0,587.1 440.5,586.2 442.0,585.2 443.5,584.3 445.0,583.4 446.5,582.4 448.0,581.5 449.5,580.5 451.0,579.6 452.5,578.7 454.0,577.7 455.5,576.8 457.0,575.9 458.5,574.9 460.0,574.0 461.5,573.1 463.0,572.1 464.5,571.2 466.0,570.3 467.5,569.4 469.0,568.4 470.5,567.5 472.0,566.6 473.5,565.7 475.0,564.8 476.5,563.9 478.0,563.0 479.5,562.1 481.0,561.2 482.5,560.3 484.0,559.4 485.5,558.5 487.0,557.6 488.5,556.7 490.0,555.8 491.5,555.0 493.0,554.1 494.5,553.2 496.0,552.3 497.5,551.5 499.0,550.6 500.5,549.8 502.0,548.9 503.5,548.1 505.0,547.2 506.5,546.4 508.0,545.6 509.5,544.8 511.0,543.9 512.5,543.1 514.0,542.3 515.5,541.5 517.0,540.7 518.5,539.9 520.0,539.1 521.5,538.4 523.0,537.6 524.5,536.8 526.0,536.1 527.5,535.3 529.0,534.6 530.5,533.8 532.0,533.1 533.5,532.4 535.0,531.7 536.5,531.0 538.0,530.3 539.5,529.6 541.0,528.9 542.5,528.3 544.0,527.6 545.5,526.9 547.0,526.3 548.5,525.7 550.0,525.1 551.5,524.5 553.0,523.9 554.5,523.3 556.0,522.7 557.5,522.1 559.0,521.6 560.5,521.1 562.0,520.5 563.5,520.0 565.0,519.6 566.5,519.1 568.0,518.6 569.5,518.2 571.0,517.8 572.5,517.4 574.0,517.0 575.5,516.6 577.0,516.3 578.5,516.0 580.0,515.7 581.5,515.5 583.0,515.3 584.5,515.1 586.0,515.0 742.0,515.0"/>
+<path d="M332.9425,648.2000803642117 L332.9425,699" fill="none" stroke="#b16a25" stroke-width="1" stroke-dasharray="4 4"/>
+<circle cx="332.9425" cy="648.2000803642117" r="5" fill="#b16a25"/>
+<path d="M539.0575,529.7999196357883 L539.0575,699" fill="none" stroke="#b16a25" stroke-width="1" stroke-dasharray="4 4"/>
+<circle cx="539.0575" cy="529.7999196357883" r="5" fill="#b16a25"/>
+<path d="M332.9425,707 L539.0575,707" fill="none" stroke="#536a6f" stroke-width="1" stroke-dasharray="none"/>
+<path d="M332.9425,702 L332.9425,712" fill="none" stroke="#536a6f" stroke-width="2" stroke-dasharray="none"/>
+<path d="M539.0575,702 L539.0575,712" fill="none" stroke="#536a6f" stroke-width="2" stroke-dasharray="none"/>
+<text x="436.0" y="699" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="18" font-weight="400" fill="#536a6f" text-anchor="middle">Δx₁₀–₉₀</text>
+<text x="744" y="689" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="17" font-weight="400" fill="#536a6f" text-anchor="end">x（mm）</text>
+<text x="815" y="525" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="20" font-weight="600" fill="#182e37" text-anchor="start">边缘锋利度</text>
+<text x="815" y="580" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="34" font-weight="600" fill="#007b76" text-anchor="start">S = 0.8 / Δx₁₀–₉₀</text>
+<text x="815" y="630" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="20" font-weight="400" fill="#182e37" text-anchor="start">同样 80% 的光强变化，</text>
+<text x="815" y="664" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="20" font-weight="400" fill="#182e37" text-anchor="start">跨越距离越短，边缘越锋利。</text>
+</svg>

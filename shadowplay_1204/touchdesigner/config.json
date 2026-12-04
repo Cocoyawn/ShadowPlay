@@ -1,0 +1,16 @@
+{
+  "host": "127.0.0.1",
+  "port": 7001,
+  "calibration_id": 1,
+  "send_hz": 30,
+  "camera_corners": [[0,0],[1,0],[1,1],[0,1]],
+  "camera_size": null,
+  "input_bottom_up": true,
+  "dark_on": 0.34,
+  "dark_off": 0.43,
+  "stable_frames": 2,
+  "min_component_cells": 3,
+  "exclude_green": true,
+  "use_background": false,
+  "note": "Replace corners with the projector viewport corners in CAMERA normalized top-left coordinates. Identity is for synthetic tests only. Check row orientation with an asymmetric marker."
+}

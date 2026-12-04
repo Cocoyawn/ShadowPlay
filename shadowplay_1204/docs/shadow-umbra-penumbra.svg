@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="870" viewBox="0 0 1400 870"><title>圆片投影的本影与半影</title><desc>有限圆形出瞳、同轴圆片及幕面的平行投影、幕面正视放大图和过圆心的光路截面。黑点表示本影，斜线表示半影。</desc>
+<defs><pattern id="dots" patternUnits="userSpaceOnUse" width="6" height="6"><rect width="6" height="6" fill="white"/><circle cx="3" cy="3" r="1.05"/></pattern>
+<pattern id="hatch" patternUnits="userSpaceOnUse" width="7" height="7"><rect width="7" height="7" fill="white"/><path d="M-1,1l2,-2 M0,7l7,-7 M6,8l2,-2" fill="none" stroke="black" stroke-width="1.05"/></pattern></defs><rect width="1400" height="870" fill="white"/>
+<text x="52" y="60" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="37" font-weight="650" text-anchor="start">圆片投影的本影与半影</text>
+<text x="1348" y="56" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="end">ShadowPlay   /   几何光学</text>
+<path d="M52.0000,82.0000 L1348.0000,82.0000" fill="none" stroke="black" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="52" y="125" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="24" font-weight="650" text-anchor="start">装置轴测图</text>
+<text x="997" y="125" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="24" font-weight="650" text-anchor="start">幕上阴影 · 正视放大</text>
+<path d="M624.8000,168.6000 L871.2000,95.0000 L871.2000,343.4000 L624.8000,417.0000 Z" fill="white" stroke="black" stroke-width="2" stroke-dasharray="none" stroke-linejoin="round"/>
+<circle r="38.33333333333333" transform="matrix(.77 -.23 0 -1.38 748.0 256.0)" vector-effect="non-scaling-stroke" stroke="black" stroke-width="1.6" fill="url(#hatch)"/>
+<circle r="28.33333333333333" transform="matrix(.77 -.23 0 -1.38 748.0 256.0)" vector-effect="non-scaling-stroke" stroke="black" stroke-width="1.6" fill="url(#dots)"/>
+<path d="M88.0000,360.7000 L748.0000,295.1000" fill="none" stroke="black" stroke-width="1.15" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M88.0000,319.3000 L748.0000,308.9000" fill="none" stroke="black" stroke-width="1.15" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M88.0000,360.7000 L748.0000,203.1000" fill="none" stroke="black" stroke-width="1.15" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M88.0000,319.3000 L748.0000,216.9000" fill="none" stroke="black" stroke-width="1.15" stroke-dasharray="none" stroke-linejoin="round"/>
+<circle r="15.0" transform="matrix(.77 -.23 0 -1.38 88.0 340.0)" vector-effect="non-scaling-stroke" stroke="black" stroke-width="1.6" fill="white"/>
+<circle r="25" transform="matrix(.77 -.23 0 -1.38 583.0 277.0)" vector-effect="non-scaling-stroke" stroke="black" stroke-width="1.6" fill="white"/>
+<path d="M88.0000,340.0000 L748.0000,256.0000" fill="none" stroke="black" stroke-width="1" stroke-dasharray="7 6" stroke-linejoin="round"/>
+<text x="66" y="395" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">圆形有效出瞳</text>
+<path d="M123.0000,371.0000 L84.1500,357.7100" fill="none" stroke="black" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="453" y="210" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">不透光圆片</text>
+<path d="M521.0000,216.0000 L583.0000,243.8800" fill="none" stroke="black" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="750" y="424" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">幕面 a × b</text>
+<circle cx="1124" cy="278" r="116.91666666666664" fill="url(#hatch)" stroke="black" stroke-width="1.6"/>
+<circle cx="1124" cy="278" r="86.41666666666664" fill="url(#dots)" stroke="black" stroke-width="1.6"/>
+<path d="M1204.8522,210.6560 L1257.0000,205.0000 L1271.0000,205.0000" fill="none" stroke="black" stroke-width="1.6" stroke-dasharray="none" stroke-linejoin="round"/>
+<circle cx="1204.8522497460647" cy="210.656" r="2.3" fill="black" stroke="black" stroke-width="1.6"/>
+<text x="1278" y="211" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">半影</text>
+<path d="M1165.1615,254.2354 L1257.0000,290.0000 L1271.0000,290.0000" fill="none" stroke="black" stroke-width="1.6" stroke-dasharray="none" stroke-linejoin="round"/>
+<circle cx="1165.1614657540379" cy="254.23541666666668" r="2.3" fill="black" stroke="black" stroke-width="1.6"/>
+<text x="1278" y="296" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">本影</text>
+<text x="1124" y="428" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="middle">同心圆之间为半影，内圆内为本影。</text>
+<path d="M52.0000,459.0000 L1348.0000,459.0000" fill="none" stroke="black" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="52" y="505" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="24" font-weight="650" text-anchor="start">过圆心的光路截面</text>
+<text x="930" y="505" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="24" font-weight="650" text-anchor="start">幕面尺寸与阴影半径</text>
+<path d="M591.0000,706.7500 L752.0000,738.0833 L752.0000,714.5833 Z" fill="url(#hatch)" stroke="black" stroke-width="0.5" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M591.0000,589.2500 L752.0000,557.9167 L752.0000,581.4167 Z" fill="url(#hatch)" stroke="black" stroke-width="0.5" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M591.0000,589.2500 L752.0000,581.4167 L752.0000,714.5833 L591.0000,706.7500 Z" fill="url(#dots)" stroke="black" stroke-width="0.5" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M108.0000,683.2500 L752.0000,714.5833" fill="none" stroke="black" stroke-width="1.35" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M108.0000,612.7500 L752.0000,738.0833" fill="none" stroke="black" stroke-width="1.35" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M108.0000,683.2500 L752.0000,557.9167" fill="none" stroke="black" stroke-width="1.35" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M108.0000,612.7500 L752.0000,581.4167" fill="none" stroke="black" stroke-width="1.35" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M90.0000,648.0000 L762.0000,648.0000" fill="none" stroke="black" stroke-width="1" stroke-dasharray="7 6" stroke-linejoin="round"/>
+<path d="M108.0000,683.2500 L108.0000,612.7500" fill="none" stroke="black" stroke-width="5" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M591.0000,706.7500 L591.0000,589.2500" fill="none" stroke="black" stroke-width="5" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M752.0000,539.0000 L752.0000,755.0000" fill="none" stroke="black" stroke-width="2.5" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="94" y="654" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="20" font-weight="400" text-anchor="end">D</text>
+<text x="580" y="579.25" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="20" font-weight="400" text-anchor="start">2r</text>
+<text x="752" y="538" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="17" font-weight="400" text-anchor="middle">幕</text>
+<path d="M755.0000,557.9167 L778.0000,557.9167" fill="none" stroke="black" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M755.0000,581.4167 L778.0000,581.4167" fill="none" stroke="black" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M772.0000,557.9167 L772.0000,581.4167" fill="none" stroke="black" stroke-width="1.2" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="785" y="575.6666666666666" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">w</text>
+<path d="M591.0000,775.0000 L752.0000,775.0000" fill="none" stroke="black" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M591.0000,770.0000 L591.0000,780.0000" fill="none" stroke="black" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M752.0000,770.0000 L752.0000,780.0000" fill="none" stroke="black" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="671.5" y="768" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="17" font-weight="400" text-anchor="middle">z</text>
+<path d="M108.0000,813.0000 L752.0000,813.0000" fill="none" stroke="black" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M108.0000,808.0000 L108.0000,818.0000" fill="none" stroke="black" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M752.0000,808.0000 L752.0000,818.0000" fill="none" stroke="black" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="430.0" y="806" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="17" font-weight="400" text-anchor="middle">L</text>
+<text x="930" y="557" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="20" font-weight="400" text-anchor="start">示例幕面  a × b = 320 × 180 mm</text>
+<text x="930" y="595" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="20" font-weight="400" text-anchor="start">L = 2000 mm     z = 500 mm</text>
+<text x="930" y="631" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="20" font-weight="400" text-anchor="start">D = 30 mm          r = 25 mm</text>
+<path d="M930.0000,655.0000 L1337.0000,655.0000" fill="none" stroke="black" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="930" y="695" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">本影半径</text>
+<text x="1328" y="695" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="24" font-weight="650" text-anchor="end">28.33 mm</text>
+<text x="930" y="739" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">含半影的外半径</text>
+<text x="1328" y="739" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="24" font-weight="650" text-anchor="end">38.33 mm</text>
+<text x="930" y="783" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">单侧半影宽度 w</text>
+<text x="1328" y="783" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="24" font-weight="650" text-anchor="end">10.00 mm</text>
+<text x="52" y="850" font-family="PingFang SC,Hiragino Sans GB,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start">光路截面沿光轴方向压缩绘制，横向尺寸采用同一比例。</text>
+</svg>
