@@ -1,0 +1,10 @@
+extends RefCounted
+const SHADOW:=Color("2f224f")
+const BACKGROUND:=Color("121a30")
+const OPTICAL_BACKGROUND:=Color("e1d2d7")
+const INK:=Color("dad6ed")
+const MUTED:=Color("8a849f")
+const MINT:=Color("a4ff43")
+const LIME:=Color("e3ff9a")
+const TEAL:=Color("42eda4")
+const GOLD:=Color("f5d3a0")
